@@ -55,7 +55,7 @@ dotnet run --project ConsoleTest/ConsoleTest.csproj
 
 ## Coding Guidelines
 
-This project follows the guidelines in `.github/copilot-instructions.md`:
+This project follows these guidelines:
 
 ### Style
 - Use Allman braces (opening brace on new line)
