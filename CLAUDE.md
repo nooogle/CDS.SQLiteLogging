@@ -17,7 +17,7 @@ dotnet run --project Benchmarking -c Release --framework net10.0
 
 ## Rules
 
-- The library targets `net10.0`, `net8.0` and `net48`. SQLite comes from `System.Data.SQLite` on `net48` and
+- The library targets `net10.0` and `net48`. SQLite comes from `System.Data.SQLite` on `net48` and
   `Microsoft.Data.Sqlite` on the others, chosen with `#if` and `using` aliases, so check all three when touching database
   code. The tests run on `net10.0` only.
 - `BatchLogCache` runs the middleware (`LogPipeline`) on the caller's thread, so that `GlobalLogContext` is captured at the

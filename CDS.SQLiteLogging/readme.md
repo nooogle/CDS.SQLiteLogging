@@ -5,7 +5,6 @@ CDS.SQLiteLogging is a SQLite-backed logging library for .NET applications built
 ## Supported frameworks
 
 - .NET 10 (`net10.0`)
-- .NET 8 (`net8.0`)
 - .NET Framework 4.8 (`net48`)
 
 ## Features
