@@ -2,18 +2,17 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFrameworks>net10.0-windows;net8.0-windows;net48</TargetFrameworks>
+    <TargetFrameworks>net10.0-windows;net48</TargetFrameworks>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
     <LangVersion>latest</LangVersion>
     <Platforms>AnyCPU</Platforms>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CDS.WinFormsMenus" Version="1.1.6" />
-    <PackageReference Include="Humanizer.Core" Version="3.0.10" />
+    <PackageReference Include="CDS.WinFormsMenus" />
+    <PackageReference Include="Humanizer.Core" />
   </ItemGroup>
 
   <ItemGroup>
